@@ -1,4 +1,3 @@
-Mini Project/requirements.txt
 streamlit
 pandas
 groq
