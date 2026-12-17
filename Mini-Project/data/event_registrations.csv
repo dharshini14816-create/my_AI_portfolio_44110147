@@ -1,0 +1,101 @@
+reg_id,event_name,department,year_of_study,registered_on,attended,feedback_score
+1001,Data Science Meetup,CSE,1,2026-11-24,No,
+1002,Web Development Bootcamp,IT,2,2026-11-24,Yes,5.0
+1003,AI Workshop,BME,4,2026-11-02,Yes,1.0
+1004,Web Development Bootcamp,IT,1,2026-11-18,Yes,5.0
+1005,Python for Beginners,IT,4,2026-11-19,No,
+1006,AI Workshop,IT,4,2026-11-11,No,
+1007,Web Development Bootcamp,IT,3,2026-11-04,Yes,4.0
+1008,AI Workshop,ECE,3,2026-11-20,No,
+1009,AI Workshop,EEE,1,2026-11-30,No,
+1010,AI Workshop,BME,3,2026-11-27,No,
+1011,Cloud Computing Seminar,IT,1,2026-11-02,Yes,3.0
+1012,AI Workshop,IT,1,2026-11-13,No,
+1013,Python for Beginners,ECE,2,2026-11-12,No,
+1014,Web Development Bootcamp,ECE,1,2026-11-20,Yes,5.0
+1015,Data Science Meetup,IT,2,2026-11-15,No,
+1016,Cybersecurity Awareness,BME,2,2026-11-22,No,
+1017,AI Workshop,IT,1,2026-11-26,No,
+1018,Python for Beginners,ECE,1,2026-11-07,No,
+1019,Web Development Bootcamp,EEE,4,2026-11-29,No,
+1020,Web Development Bootcamp,ECE,2,2026-11-08,No,
+1021,Data Science Meetup,BME,4,2026-11-29,No,
+1022,Cybersecurity Awareness,IT,2,2026-11-17,No,
+1023,AI Workshop,CSE,1,2026-11-05,Yes,4.0
+1024,Cloud Computing Seminar,CSE,4,2026-11-13,No,
+1025,Cloud Computing Seminar,ECE,1,2026-11-22,Yes,5.0
+1026,Cybersecurity Awareness,ECE,1,2026-11-10,No,
+1027,Web Development Bootcamp,EEE,1,2026-12-01,No,
+1028,Cloud Computing Seminar,IT,1,2026-11-28,No,
+1029,Data Science Meetup,BME,2,2026-11-05,No,
+1030,Web Development Bootcamp,BME,1,2026-11-20,No,
+1031,Python for Beginners,CSE,1,2026-11-30,No,
+1032,Cybersecurity Awareness,IT,1,2026-11-08,Yes,1.0
+1033,Data Science Meetup,EEE,1,2026-11-25,Yes,2.0
+1034,Data Science Meetup,EEE,2,2026-11-09,No,
+1035,Web Development Bootcamp,BME,2,2026-11-23,No,
+1036,Python for Beginners,ECE,4,2026-11-29,No,
+1037,AI Workshop,IT,2,2026-11-03,No,
+1038,AI Workshop,BME,2,2026-11-19,Yes,1.0
+1039,AI Workshop,CSE,2,2026-11-03,Yes,3.0
+1040,AI Workshop,BME,2,2026-11-09,No,
+1041,Web Development Bootcamp,BME,2,2026-11-24,No,
+1042,Web Development Bootcamp,EEE,4,2026-11-07,Yes,1.0
+1043,Data Science Meetup,EEE,3,2026-11-14,No,
+1044,Python for Beginners,CSE,1,2026-11-02,No,
+1045,Data Science Meetup,ECE,1,2026-11-08,Yes,2.0
+1046,Cloud Computing Seminar,EEE,2,2026-11-14,Yes,3.0
+1047,Python for Beginners,IT,1,2026-11-15,Yes,1.0
+1048,Data Science Meetup,BME,1,2026-11-03,Yes,2.0
+1049,Python for Beginners,EEE,4,2026-11-07,No,
+1050,AI Workshop,IT,4,2026-11-01,No,
+1051,Cybersecurity Awareness,EEE,3,2026-11-14,No,
+1052,Web Development Bootcamp,IT,3,2026-11-07,Yes,5.0
+1053,Data Science Meetup,BME,1,2026-11-24,No,
+1054,AI Workshop,CSE,4,2026-11-17,Yes,1.0
+1055,Cloud Computing Seminar,CSE,2,2026-11-03,Yes,2.0
+1056,Python for Beginners,CSE,2,2026-11-19,Yes,5.0
+1057,AI Workshop,EEE,3,2026-11-30,No,
+1058,Web Development Bootcamp,ECE,2,2026-11-09,No,
+1059,Web Development Bootcamp,ECE,4,2026-11-11,Yes,1.0
+1060,Python for Beginners,BME,1,2026-11-03,Yes,5.0
+1061,Cybersecurity Awareness,IT,3,2026-11-29,Yes,2.0
+1062,Cybersecurity Awareness,ECE,2,2026-11-15,No,
+1063,Cloud Computing Seminar,BME,1,2026-11-22,No,
+1064,Data Science Meetup,CSE,2,2026-11-09,Yes,1.0
+1065,Data Science Meetup,BME,2,2026-11-09,No,
+1066,Cloud Computing Seminar,IT,3,2026-11-07,No,
+1067,Cloud Computing Seminar,EEE,3,2026-11-29,Yes,1.0
+1068,Data Science Meetup,EEE,3,2026-11-02,Yes,3.0
+1069,Web Development Bootcamp,ECE,2,2026-11-24,No,
+1070,Cloud Computing Seminar,EEE,1,2026-11-04,Yes,2.0
+1071,Cloud Computing Seminar,CSE,3,2026-11-19,Yes,4.0
+1072,Web Development Bootcamp,CSE,3,2026-11-12,Yes,3.0
+1073,Web Development Bootcamp,IT,1,2026-11-12,No,
+1074,Cloud Computing Seminar,IT,2,2026-11-28,Yes,2.0
+1075,Python for Beginners,CSE,2,2026-11-24,No,
+1076,Python for Beginners,IT,3,2026-11-06,Yes,4.0
+1077,AI Workshop,EEE,2,2026-11-07,No,
+1078,Cybersecurity Awareness,ECE,2,2026-11-08,Yes,2.0
+1079,Python for Beginners,ECE,3,2026-11-28,Yes,3.0
+1080,Cybersecurity Awareness,BME,4,2026-11-22,No,
+1081,AI Workshop,CSE,3,2026-11-06,No,
+1082,AI Workshop,CSE,4,2026-11-12,No,
+1083,Python for Beginners,BME,1,2026-11-13,Yes,3.0
+1084,AI Workshop,EEE,1,2026-11-17,Yes,3.0
+1085,Python for Beginners,CSE,3,2026-11-20,No,
+1086,Data Science Meetup,CSE,3,2026-11-17,No,
+1087,Data Science Meetup,EEE,3,2026-11-13,No,
+1088,Cloud Computing Seminar,IT,2,2026-11-14,No,
+1089,Data Science Meetup,IT,3,2026-11-13,Yes,3.0
+1090,Cybersecurity Awareness,IT,4,2026-11-26,No,
+1091,Python for Beginners,EEE,4,2026-11-22,Yes,5.0
+1092,Python for Beginners,IT,1,2026-11-10,No,
+1093,AI Workshop,IT,3,2026-11-08,Yes,2.0
+1094,AI Workshop,CSE,2,2026-11-16,Yes,4.0
+1095,Python for Beginners,BME,2,2026-11-23,No,
+1096,Python for Beginners,EEE,2,2026-11-05,Yes,1.0
+1097,Python for Beginners,IT,2,2026-11-26,No,
+1098,AI Workshop,BME,2,2026-11-30,Yes,4.0
+1099,Web Development Bootcamp,EEE,3,2026-12-01,No,
+1100,Cloud Computing Seminar,BME,4,2026-11-27,No,
